@@ -49,9 +49,14 @@ Change Jesus by your User.
 
 6. Web Visualization
 
+Go to the terminal
+
 `cd Dycon-project/source_code_web/`
-Server execution
+
+a execution server
+
 `jekyll server`
+
 And go to web browser (Google Chrome,Safari,Firefox)
 
 [http://localhost:4000/dycon-platform-documentation/](http://localhost:4000/dycon-platform-documentation/) 
