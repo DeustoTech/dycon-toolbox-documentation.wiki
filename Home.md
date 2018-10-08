@@ -6,6 +6,10 @@ To start contributing to the DyCon page we must have these tools installed
 - [Jekyll](https://jekyllrb.com/docs/installation/)
 - [Dropbox](https://www.dropbox.com/es_ES/install)
 
-## Type of Contents
 
+## Type of Contents
+- Posts
+- Tutorials
+- Function Documentation
 ## Work Methodology 
+- Every Week Dropbox Update
