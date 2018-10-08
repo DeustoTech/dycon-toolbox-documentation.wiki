@@ -5,3 +5,7 @@ To start contributing to the DyCon page we must have these tools installed
   * [Markender](https://marketplace.visualstudio.com/items?itemName=mjwsteenbergen.markender)
 - [Jekyll](https://jekyllrb.com/docs/installation/)
 - [Dropbox](https://www.dropbox.com/es_ES/install)
+
+## Type of Contents
+
+## Work Methodology 
