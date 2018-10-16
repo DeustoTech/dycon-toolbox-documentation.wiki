@@ -25,22 +25,36 @@ In this case,
   - Tutorial numeration is P0001
 
 
-3. You must work on a **LOCAL COPY** of the Dycon-Project shared folder. Entry in MATLAB and put yourself in folder `Dycon-project/source_code`. Also create folder named `'tutorials/WP01_xxxx/P0001_xxxx/'`. This will be your working folder.
+3. You must work on a **LOCAL COPY** of the Dycon-Project shared folder. Entry in MATLAB and put yourself in folder `Dycon-project/source_code`. Add the all folder of this path.
+
+![](https://ibb.co/cmqz30)
+![](https://ibb.co/nxxe30)
+
+ Also create folder named `'tutorials/WP01_xxxx/P0001_xxxx/'`. This will be your working folder.
 
 ![](https://image.ibb.co/hF3LDp/Captura_de_pantalla_2018_10_08_16_26_35.png)
 
 4. In your working folder you should create a `xxxxxx.m` file, with any name. It is important that there is only one file. If you have other sub-functions you should store them in a sub-folder called 'functions'
 
 5. Convert MATLAB-file to *.md. Use next command to conversion: `examples2blog('WP01','P0001','user','Jesus')`. Change Jesus by your User.
+You need open examples2blog.m. In MATLAB console type:
+```
+open examples2blog
+```
 
-6. Web Visualization. Go to the terminal with command:`cd Dycon-project/source_code_web/`.  And execute server  with command `jekyll server`. Last, you go to web browser (Google Chrome,Safari,Firefox), and entry in: [http://localhost:4000/dycon-platform-documentation/](http://localhost:4000/dycon-platform-documentation/). 
+6. Web Visualization. Go to the terminal with command:
+```cd Dycon-project/source_code_web/```
+And execute server  with 
+```jekyll server``` 
+Last, you go to web browser (Google Chrome,Safari,Firefox), and entry in: [http://localhost:4000/dycon-platform-documentation/](http://localhost:4000/dycon-platform-documentation/). 
 
-### Posible Problems 
+### Posible Problems
+If you have any problem with  `jekyll server` command
+```
 sudo gem install unicode_utils
 sudo gem install jekyll-paginate
 sudo gem install jekyll-scholar
-
-
+```
 
 # Steps of the Post creation.
 
