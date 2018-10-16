@@ -30,9 +30,28 @@ open examples2blog
 ![](https://image.ibb.co/iykowL/Configexample.gif)
 You need insert your configuration in `examples2blog.m` file.
 ```matlab
-case 'YourName'
-       path_source        = '$PATH_FOLDER/Dycon-Project/source_code'
-       path_documentation = '$PATH_FOLDER/Dycon-Project/source_code_web'
+     p = inputParser;
+     
+     addRequired(p,'WP')
+     addRequired(p,'number')
+     addOptional(p,'user','Jesus')
+     
+     parse(p,WP,number,varargin{:})
+    
+     user = p.Results.user;
+     
+     switch user
+         case  'Jesus'
+            path_source        ='/Users/jesusoroya/Desktop/Dycon-Project/source_code';
+            path_documentation ='/Users/jesusoroya/Desktop/Dycon-Project/source_code_web';      
+         case 'Umberto'
+            path_source .      ='/home/umberto/Desktop/Dycon-Project/source_code';
+            path_documentation ='/home/umberto/Desktop/Dycon-Project/source_code_web'; 
+         case 'YourName'
+            path_source        = '$PATH_FOLDER/Dycon-Project/source_code'       % <== your path folder
+            path_documentation = '$PATH_FOLDER/Dycon-Project/source_code_web'   % <== your path folder
+     end
+
 ```
 
 $PATH_FOLDER must be change by the path where is your `Dycon-Project` folder. Remember not to work in the Dropbox folder.
