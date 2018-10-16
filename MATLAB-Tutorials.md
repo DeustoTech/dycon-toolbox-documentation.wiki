@@ -30,27 +30,27 @@ open examples2blog
 ![](https://image.ibb.co/iykowL/Configexample.gif)
 You need insert your configuration in `examples2blog.m` file.
 ```matlab
-     p = inputParser;
+p = inputParser;
      
-     addRequired(p,'WP')
-     addRequired(p,'number')
-     addOptional(p,'user','Jesus')
+addRequired(p,'WP')
+addRequired(p,'number')
+addOptional(p,'user','Jesus')
      
-     parse(p,WP,number,varargin{:})
+parse(p,WP,number,varargin{:})
     
-     user = p.Results.user;
+user = p.Results.user;
      
-     switch user
-         case  'Jesus'
-            path_source        ='/Users/jesusoroya/Desktop/Dycon-Project/source_code';
-            path_documentation ='/Users/jesusoroya/Desktop/Dycon-Project/source_code_web';      
-         case 'Umberto'
-            path_source .      ='/home/umberto/Desktop/Dycon-Project/source_code';
-            path_documentation ='/home/umberto/Desktop/Dycon-Project/source_code_web'; 
-         case 'YourName'
-            path_source        = '$PATH_FOLDER/Dycon-Project/source_code'       % <== your path folder
-            path_documentation = '$PATH_FOLDER/Dycon-Project/source_code_web'   % <== your path folder
-     end
+switch user
+   case  'Jesus'
+      path_source        ='/Users/jesusoroya/Desktop/Dycon-Project/source_code';
+      path_documentation ='/Users/jesusoroya/Desktop/Dycon-Project/source_code_web';      
+   case 'Umberto'
+      path_source .      ='/home/umberto/Desktop/Dycon-Project/source_code';
+      path_documentation ='/home/umberto/Desktop/Dycon-Project/source_code_web'; 
+   case 'YourName'
+      path_source        = '$PATH_FOLDER/Dycon-Project/source_code'       % <== your path folder
+      path_documentation = '$PATH_FOLDER/Dycon-Project/source_code_web'   % <== your path folder
+end
 
 ```
 
