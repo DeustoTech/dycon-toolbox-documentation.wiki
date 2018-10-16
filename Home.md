@@ -41,14 +41,14 @@ You need open examples2blog.m. In MATLAB console type:
 open examples2blog
 ```
 ![](https://image.ibb.co/iykowL/Configexample.gif)
-You need insert your configuration 
+You need insert your configuration in `examples2blog.m` file.
 ```matlab
 case 'YourName'
-       path_source = '$PATH_FOLDER/Dycon-Project/source_code'
+       path_source        = '$PATH_FOLDER/Dycon-Project/source_code'
        path_documentation = '$PATH_FOLDER/Dycon-Project/source_code_web'
 ```
 
-$PATH_FOLDER must be change by the path where is your Dycon-Project folder. Remember not to work in the Dropbox folder.
+$PATH_FOLDER must be change by the path where is your `Dycon-Project` folder. Remember not to work in the Dropbox folder.
 
 6. Web Visualization. Go to the terminal with command:
 ```cd Dycon-project/source_code_web/```
@@ -57,7 +57,7 @@ And execute server  with
 Last, you go to web browser (Google Chrome,Safari,Firefox), and entry in: [http://localhost:4000/dycon-platform-documentation/](http://localhost:4000/dycon-platform-documentation/). 
 
 ### Posible Problems
-If you have any problem with  `jekyll server` command
+If you have any problem with  `jekyll server` command, you can copy the follow lines in your terminal. You must be in dir `$PATH_FOLDER/Dycon-Project/source_code_web`
 ```
 sudo gem install unicode_utils
 sudo gem install jekyll-paginate
