@@ -27,8 +27,7 @@ In this case,
 
 3. You must work on a **LOCAL COPY** of the Dycon-Project shared folder. Entry in MATLAB and put yourself in folder `Dycon-project/source_code`. Add the all folder of this path.
 
-![](https://ibb.co/cmqz30)
-![](https://ibb.co/nxxe30)
+![](https://image.ibb.co/cPQowL/AddPath.gif)
 
  Also create folder named `'tutorials/WP01_xxxx/P0001_xxxx/'`. This will be your working folder.
 
@@ -41,6 +40,15 @@ You need open examples2blog.m. In MATLAB console type:
 ```
 open examples2blog
 ```
+![](https://image.ibb.co/iykowL/Configexample.gif)
+You need insert your configuration 
+```matlab
+case 'YourName'
+       path_source = '$PATH_FOLDER/Dycon-Project/source_code'
+       path_documentation = '$PATH_FOLDER/Dycon-Project/source_code_web'
+```
+
+$PATH_FOLDER must be change by the path where is your Dycon-Project folder. Remember not to work in the Dropbox folder.
 
 6. Web Visualization. Go to the terminal with command:
 ```cd Dycon-project/source_code_web/```
