@@ -1,7 +1,7 @@
  # Steps to create MATLAB Tutorial.
 ### 1. Receive a github card with the assigned task
 
-![](https://image.ibb.co/bQnYzU/Captura_de_pantalla_2018_10_08_16_13_50.png)
+![Github Card](https://image.ibb.co/bQnYzU/Captura_de_pantalla_2018_10_08_16_13_50.png)
 
 ### 2. Identify Workpackage and numeration of this task
 In this case, 
@@ -11,23 +11,22 @@ In this case,
 
 ### 3. Add MATLAB folders
 You must work on a **LOCAL COPY** of the Dycon-Project shared folder. Entry in MATLAB and put yourself in folder `Dycon-project/source_code`. Add the all folder of this path.
-
-![](https://image.ibb.co/cPQowL/AddPath.gif)
-
+<kbd>![](https://image.ibb.co/cPQowL/AddPath.gif)</kbd>
  Also create folder named `'tutorials/WP01_xxxx/P0001_xxxx/'`. This will be your working folder.
-
-![](https://image.ibb.co/hF3LDp/Captura_de_pantalla_2018_10_08_16_26_35.png)
+<kbd>![](https://image.ibb.co/hF3LDp/Captura_de_pantalla_2018_10_08_16_26_35.png)</kbd>
 
 ### 4. Create your MATLAB file
-In your working folder you should create a `xxxxxx.m` file, with any name. It is important that there is only one file. If you have other sub-functions you should store them in a sub-folder called 'functions'
+In your working folder you should create a `xxxxxx.m` file, with any name. It is important that there is only one file. If you have other sub-functions you should store them in a sub-folder called 'functions'.
 
-### 5. Convert MATLAB-file to *.md.
+### 5. Convert MATLAB-file to *.md
+
 Use next command to conversion: `examples2blog('WP01','P0001','user','Jesus')`. Change Jesus by your User.
 You need open examples2blog.m. In MATLAB console type:
 ```
 open examples2blog
 ```
 ![](https://image.ibb.co/iykowL/Configexample.gif)
+
 You need insert your configuration in `examples2blog.m` file.
 ```matlab
 p = inputParser;
@@ -72,3 +71,17 @@ sudo gem install jekyll-scholar
 ```
 ### 7. Load in your work in Github card.
 
+Entry in details of your Github card 
+<kbd>
+![Card Github](https://serving.photos.photobox.com/25538429aa50de3afe282b9736c812065a6377e60c62a0ff71fd6e74c48902549c0abf6e.jpg)
+</kbd>
+
+A new window will open with all the information about that task. In that window you must upload your .zip file in a comment.
+<kbd>
+![Upload 1 File Zip](https://serving.photos.photobox.com/89756771f4866fe3cfc29450177a00d16051f20ca419847f5b5c90bfe21b59d68a31ff78.jpg)
+</kbd>
+You can see your comment in follow picture.
+<kbd>
+![Comment your file Zip](https://serving.photos.photobox.com/76241300707549999c763fd3dbfc89de0f550644ef9fadc50ebacb68f7f64383772161bd.jpg)
+</kbd>
+# Then your work is over. Congratulations!!!!.
